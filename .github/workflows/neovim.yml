@@ -1,0 +1,30 @@
+name: Neovim integration
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  load-colorscheme:
+    name: Load colorscheme
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Install Neovim
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y neovim
+
+      - name: Test default colorscheme loading
+        run: |
+          nvim --headless -u NONE \
+            -c "set rtp^=." \
+            -c "colorscheme dukh" \
+            -c "lua assert(vim.g.colors_name == 'dukh', 'Dukh did not load')" \
+            -c "lua assert(vim.api.nvim_get_hl(0, { name = 'Normal' }).bg ~= nil, 'Normal background missing')" \
+            -c "lua assert(vim.api.nvim_get_hl(0, { name = 'String' }).fg ~= nil, 'String highlight missing')" \
+            -c "qa!"
