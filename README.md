@@ -14,11 +14,38 @@ Each flavor represents a different mood, built around carefully selected colors,
 
 ## Installation
 
-TBD
+## lazy.nvim
 
-## Usage
+```lua
+{
+    "TynK-M/dukh",
+    lazy = false,
 
-TBD
+    opts = {
+        style = "nochnitsa",
+    },
+
+    config = function(_, opts)
+        require("dukh").setup(opts)
+        vim.cmd.colorscheme("dukh")
+    end,
+}
+
+```
+
+## Configuration
+
+Dukh uses nochnitsa as its default style.
+
+To select a style explicitly, set the style option:
+
+```lua
+require("dukh").setup({
+    style = "nochnitsa",
+})
+
+vim.cmd.colorsheme("dukh")
+```
 
 ## Contributing
 
@@ -27,4 +54,3 @@ Every contribution is welcome, open an issue and ask to be assigned.
 ## License
 
 See the [MIT License](LICENSE) for details.
-
