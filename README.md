@@ -1,3 +1,5 @@
+[![Code Quality](https://github.com/TynK-M/dukh/actions/workflows/code-qual.yml/badge.svg)](https://github.com/TynK-M/dukh/actions/workflows/code-qual.yml) [![Neovim Integration](https://github.com/TynK-M/dukh/actions/workflows/neovim.yml/badge.svg)](https://github.com/TynK-M/dukh/actions/workflows/neovim.yml)
+
 # Dukh (дух)
 
 *дух - spirit, breath, essence.*
