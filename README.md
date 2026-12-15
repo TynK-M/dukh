@@ -2,24 +2,25 @@
 
 *дух - spirit, breath, essence.*
 
-In Slavic folklore, spirits are deeply connected to the places they inhabit. Forests, rivers, homes and fields each have their own guardians, creatures and mysteries.
+In Slavic folklore, spirits are woven into everyday life and the places around us. Forests, rivers, homes and fields each have their own guardians, creatures and mysteries.
 
-**Dukh** takes inspiration from this connection between spirits and nature, particularly the quiet and mysterious atmosphere.
+**Dukh** takes inspiration from these spirits and the folklore surrounding them, translating their different characters into colorschemes for Neovim.
 
 ## Colorschemes
 
-Dukh is a collection of Neovim colorschemes exploring different interpretations of this atmosphere.
+Dukh is a collection of colorschemes, each inspired by a different spirit from Slavic folklore.
 
-Each flavor represents a different mood, built around carefully selected colors, balanced contrast and a consistent visual identity.
+Every flavor has its own palette, mood and visual identity, developed around carefully selected colors and balanced contrast.
 
 ## Installation
 
-## lazy.nvim
+### lazy.nvim
 
 ```lua
 {
     "TynK-M/dukh",
     lazy = false,
+    priority = 1000,
 
     opts = {
         style = "nochnitsa",
@@ -30,26 +31,25 @@ Each flavor represents a different mood, built around carefully selected colors,
         vim.cmd.colorscheme("dukh")
     end,
 }
-
 ```
 
 ## Configuration
 
-Dukh uses nochnitsa as its default style.
+Dukh uses `nochnitsa` as its default style, so specifying it is optional.
 
-To select a style explicitly, set the style option:
+To select a style explicitly:
 
 ```lua
 require("dukh").setup({
     style = "nochnitsa",
 })
 
-vim.cmd.colorsheme("dukh")
+vim.cmd.colorscheme("dukh")
 ```
 
 ## Contributing
 
-Every contribution is welcome, open an issue and ask to be assigned.
+Contributions are welcome. If you'd like to contribute, open an issue to discuss your idea before getting started.
 
 ## License
 
