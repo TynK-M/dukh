@@ -16,10 +16,10 @@ Every flavor has its own palette, mood and visual identity, developed around car
 
 ## Installation
 
-### lazy.nvim
+### Using lazy.nvim
 
 ```lua
-{
+return {
     "TynK-M/dukh",
     lazy = false,
     priority = 1000,
@@ -33,6 +33,51 @@ Every flavor has its own palette, mood and visual identity, developed around car
         vim.cmd.colorscheme("dukh")
     end,
 }
+```
+
+### Using packer
+
+```lua
+use {
+    "TynK-M/dukh",
+
+    config = function()
+        require("dukh").setup({
+            style = "nochnitsa",
+        })
+        vim.cmd.colorscheme("dukh")
+    end,
+}
+```
+
+### Using vim.pack (Neovim 0.12+)
+
+```lua
+vim.pack.add({
+    "https://github.com/TynK-M/dukh",
+})
+
+require("dukh").setup({
+    style = "nochnitsa",
+})
+
+vim.cmd.colorscheme("dukh")
+```
+
+### Using vim-plug
+
+```vim
+Plug 'TynK-M/dukh'
+```
+
+Then add to your Neovim configuration:
+
+```lua
+require("dukh").setup({
+    style = "nochnitsa",
+})
+
+vim.cmd.colorscheme("dukh")
 ```
 
 ## Configuration
